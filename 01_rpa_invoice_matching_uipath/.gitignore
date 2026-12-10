@@ -1,0 +1,18 @@
+# Generated test data (recreate with: python generate_data.py)
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# UiPath Studio local and build files
+.local/
+.tmp/
+*.nupkg
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

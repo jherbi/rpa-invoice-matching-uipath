@@ -1,0 +1,10 @@
+{
+  "price_tolerance_percent": 2,
+  "erp_base_url": "http://127.0.0.1:5000",
+  "erp_username": "rpa.invoices",
+  "erp_password": "Demo123!",
+  "erp_api_key": "demo-api-key-123",
+  "erp_latency_ms": [200, 1200],
+  "erp_failure_rate_percent": 3,
+  "erp_session_timeout_minutes": 15
+}
