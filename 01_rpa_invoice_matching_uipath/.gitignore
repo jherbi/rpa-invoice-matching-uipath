@@ -1,5 +1,7 @@
 # Generated test data (recreate with: python generate_data.py)
-data/
+data/*
+!data/invoices/
+!data/expected_results.csv
 
 # Python
 __pycache__/

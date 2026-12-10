@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Simplified structure modelled on KSeF FA(3). Fictional data. -->
+<Faktura>
+  <Naglowek>
+    <KodFormularza kodSystemowy="FA (3)" wersjaSchemy="1-0E">FA</KodFormularza>
+    <WariantFormularza>3</WariantFormularza>
+    <DataWytworzeniaFa>2026-11-05T08:00:00Z</DataWytworzeniaFa>
+  </Naglowek>
+  <Podmiot1>
+    <DaneIdentyfikacyjne>
+      <NIP>7532871012</NIP>
+      <Nazwa>Hexacore Components Sp. z o.o.</Nazwa>
+    </DaneIdentyfikacyjne>
+    <Adres><KodKraju>PL</KodKraju><AdresL1>Wrocław</AdresL1></Adres>
+  </Podmiot1>
+  <Podmiot2>
+    <DaneIdentyfikacyjne>
+      <NIP>7792433421</NIP>
+      <Nazwa>Elektro-Sieć Demo S.A.</Nazwa>
+    </DaneIdentyfikacyjne>
+    <Adres><KodKraju>PL</KodKraju><AdresL1>ul. Testowa 10, 60-001 Poznań</AdresL1></Adres>
+  </Podmiot2>
+  <Fa>
+    <KodWaluty>PLN</KodWaluty>
+    <P_1>2026-11-05</P_1>
+    <P_2>FV/863/10/2026</P_2>
+    <P_13_1>46070.22</P_13_1>
+    <P_14_1>10596.15</P_14_1>
+    <P_15>56666.37</P_15>
+    <RodzajFaktury>VAT</RodzajFaktury>
+    <FaWiersz>
+      <NrWierszaFa>1</NrWierszaFa>
+      <GTIN>5908313678372</GTIN>
+      <P_7>Hexacore Pralka K110</P_7>
+      <P_8A>szt.</P_8A>
+      <P_8B>12</P_8B>
+      <P_9A>2333.06</P_9A>
+      <P_11>27996.72</P_11>
+      <P_12>23</P_12>
+    </FaWiersz>
+    <FaWiersz>
+      <NrWierszaFa>2</NrWierszaFa>
+      <GTIN>5908557444313</GTIN>
+      <P_7>Hexacore Konsola F535</P_7>
+      <P_8A>szt.</P_8A>
+      <P_8B>10</P_8B>
+      <P_9A>1807.35</P_9A>
+      <P_11>18073.50</P_11>
+      <P_12>23</P_12>
+    </FaWiersz>
+    <WarunkiTransakcji>
+      <Zamowienia>
+        <NrZamowienia>PO/2026/00002</NrZamowienia>
+      </Zamowienia>
+    </WarunkiTransakcji>
+  </Fa>
+</Faktura>

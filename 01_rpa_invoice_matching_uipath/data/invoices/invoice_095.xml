@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Simplified structure modelled on KSeF FA(3). Fictional data. -->
+<Faktura>
+  <Naglowek>
+    <KodFormularza kodSystemowy="FA (3)" wersjaSchemy="1-0E">FA</KodFormularza>
+    <WariantFormularza>3</WariantFormularza>
+    <DataWytworzeniaFa>2026-11-04T08:00:00Z</DataWytworzeniaFa>
+  </Naglowek>
+  <Podmiot1>
+    <DaneIdentyfikacyjne>
+      <NIP>2316475254</NIP>
+      <Nazwa>Amberfield AGD S.A.</Nazwa>
+    </DaneIdentyfikacyjne>
+    <Adres><KodKraju>PL</KodKraju><AdresL1>Gdańsk</AdresL1></Adres>
+  </Podmiot1>
+  <Podmiot2>
+    <DaneIdentyfikacyjne>
+      <NIP>7792433421</NIP>
+      <Nazwa>Elektro-Sieć Demo S.A.</Nazwa>
+    </DaneIdentyfikacyjne>
+    <Adres><KodKraju>PL</KodKraju><AdresL1>ul. Testowa 10, 60-001 Poznań</AdresL1></Adres>
+  </Podmiot2>
+  <Fa>
+    <KodWaluty>PLN</KodWaluty>
+    <P_1>2026-11-04</P_1>
+    <P_2>FV/887/10/2026</P_2>
+    <P_13_1>35382.20</P_13_1>
+    <P_14_1>8137.91</P_14_1>
+    <P_15>43520.11</P_15>
+    <RodzajFaktury>VAT</RodzajFaktury>
+    <FaWiersz>
+      <NrWierszaFa>1</NrWierszaFa>
+      <GTIN>5906272980697</GTIN>
+      <P_7>Amberfield Drukarka X917</P_7>
+      <P_8A>szt.</P_8A>
+      <P_8B>10</P_8B>
+      <P_9A>881.63</P_9A>
+      <P_11>8816.30</P_11>
+      <P_12>23</P_12>
+    </FaWiersz>
+    <FaWiersz>
+      <NrWierszaFa>2</NrWierszaFa>
+      <GTIN>5908937346701</GTIN>
+      <P_7>Amberfield Ekspres do kawy G651</P_7>
+      <P_8A>szt.</P_8A>
+      <P_8B>12</P_8B>
+      <P_9A>1166.60</P_9A>
+      <P_11>13999.20</P_11>
+      <P_12>23</P_12>
+    </FaWiersz>
+    <FaWiersz>
+      <NrWierszaFa>3</NrWierszaFa>
+      <GTIN>5906690967058</GTIN>
+      <P_7>Amberfield Telewizor D952</P_7>
+      <P_8A>szt.</P_8A>
+      <P_8B>6</P_8B>
+      <P_9A>2094.45</P_9A>
+      <P_11>12566.70</P_11>
+      <P_12>23</P_12>
+    </FaWiersz>
+    <WarunkiTransakcji>
+      <Zamowienia>
+        <NrZamowienia>PO/2026/00095</NrZamowienia>
+      </Zamowienia>
+    </WarunkiTransakcji>
+  </Fa>
+</Faktura>

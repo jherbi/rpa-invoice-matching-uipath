@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Simplified structure modelled on KSeF FA(3). Fictional data. -->
+<Faktura>
+  <Naglowek>
+    <KodFormularza kodSystemowy="FA (3)" wersjaSchemy="1-0E">FA</KodFormularza>
+    <WariantFormularza>3</WariantFormularza>
+    <DataWytworzeniaFa>2026-10-10T08:00:00Z</DataWytworzeniaFa>
+  </Naglowek>
+  <Podmiot1>
+    <DaneIdentyfikacyjne>
+      <NIP>9543534621</NIP>
+      <Nazwa>Helios Solar Tech Sp. z o.o. Sp.k.</Nazwa>
+    </DaneIdentyfikacyjne>
+    <Adres><KodKraju>PL</KodKraju><AdresL1>Kraków</AdresL1></Adres>
+  </Podmiot1>
+  <Podmiot2>
+    <DaneIdentyfikacyjne>
+      <NIP>7792433421</NIP>
+      <Nazwa>Elektro-Sieć Demo S.A.</Nazwa>
+    </DaneIdentyfikacyjne>
+    <Adres><KodKraju>PL</KodKraju><AdresL1>ul. Testowa 10, 60-001 Poznań</AdresL1></Adres>
+  </Podmiot2>
+  <Fa>
+    <KodWaluty>PLN</KodWaluty>
+    <P_1>2026-10-10</P_1>
+    <P_2>FV/346/10/2026</P_2>
+    <P_13_1>31803.14</P_13_1>
+    <P_14_1>7314.72</P_14_1>
+    <P_15>39117.86</P_15>
+    <RodzajFaktury>VAT</RodzajFaktury>
+    <FaWiersz>
+      <NrWierszaFa>1</NrWierszaFa>
+      <GTIN>5908117758911</GTIN>
+      <P_7>Helios Laptop Z531</P_7>
+      <P_8A>szt.</P_8A>
+      <P_8B>5</P_8B>
+      <P_9A>3243.62</P_9A>
+      <P_11>16218.10</P_11>
+      <P_12>23</P_12>
+    </FaWiersz>
+    <FaWiersz>
+      <NrWierszaFa>2</NrWierszaFa>
+      <GTIN>5900205395022</GTIN>
+      <P_7>Helios Laptop B776</P_7>
+      <P_8A>szt.</P_8A>
+      <P_8B>6</P_8B>
+      <P_9A>2441.08</P_9A>
+      <P_11>14646.48</P_11>
+      <P_12>23</P_12>
+    </FaWiersz>
+    <FaWiersz>
+      <NrWierszaFa>3</NrWierszaFa>
+      <GTIN>5908470076615</GTIN>
+      <P_7>Helios Słuchawki M144</P_7>
+      <P_8A>szt.</P_8A>
+      <P_8B>2</P_8B>
+      <P_9A>469.28</P_9A>
+      <P_11>938.56</P_11>
+      <P_12>23</P_12>
+    </FaWiersz>
+    <WarunkiTransakcji>
+      <Zamowienia>
+        <NrZamowienia>PO/2026/00074</NrZamowienia>
+      </Zamowienia>
+    </WarunkiTransakcji>
+  </Fa>
+</Faktura>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Simplified structure modelled on KSeF FA(3). Fictional data. -->
+<Faktura>
+  <Naglowek>
+    <KodFormularza kodSystemowy="FA (3)" wersjaSchemy="1-0E">FA</KodFormularza>
+    <WariantFormularza>3</WariantFormularza>
+    <DataWytworzeniaFa>2026-11-16T08:00:00Z</DataWytworzeniaFa>
+  </Naglowek>
+  <Podmiot1>
+    <DaneIdentyfikacyjne>
+      <NIP>8182278247</NIP>
+      <Nazwa>Meridian Cables Sp. z o.o. Sp.k.</Nazwa>
+    </DaneIdentyfikacyjne>
+    <Adres><KodKraju>PL</KodKraju><AdresL1>Szczecin</AdresL1></Adres>
+  </Podmiot1>
+  <Podmiot2>
+    <DaneIdentyfikacyjne>
+      <NIP>7792433421</NIP>
+      <Nazwa>Elektro-Sieć Demo S.A.</Nazwa>
+    </DaneIdentyfikacyjne>
+    <Adres><KodKraju>PL</KodKraju><AdresL1>ul. Testowa 10, 60-001 Poznań</AdresL1></Adres>
+  </Podmiot2>
+  <Fa>
+    <KodWaluty>PLN</KodWaluty>
+    <P_1>2026-11-16</P_1>
+    <P_2>FV/406/11/2026</P_2>
+    <P_13_1>70478.06</P_13_1>
+    <P_14_1>16209.95</P_14_1>
+    <P_15>86688.01</P_15>
+    <RodzajFaktury>VAT</RodzajFaktury>
+    <FaWiersz>
+      <NrWierszaFa>1</NrWierszaFa>
+      <GTIN>5900348247714</GTIN>
+      <P_7>Meridian Monitor X552</P_7>
+      <P_8A>szt.</P_8A>
+      <P_8B>50</P_8B>
+      <P_9A>400.52</P_9A>
+      <P_11>20026.00</P_11>
+      <P_12>23</P_12>
+    </FaWiersz>
+    <FaWiersz>
+      <NrWierszaFa>2</NrWierszaFa>
+      <GTIN>5906808760380</GTIN>
+      <P_7>Meridian Pralka F218</P_7>
+      <P_8A>szt.</P_8A>
+      <P_8B>24</P_8B>
+      <P_9A>1549.09</P_9A>
+      <P_11>37178.16</P_11>
+      <P_12>23</P_12>
+    </FaWiersz>
+    <FaWiersz>
+      <NrWierszaFa>3</NrWierszaFa>
+      <GTIN>5902567468079</GTIN>
+      <P_7>Meridian Lodówka X207</P_7>
+      <P_8A>szt.</P_8A>
+      <P_8B>10</P_8B>
+      <P_9A>1327.39</P_9A>
+      <P_11>13273.90</P_11>
+      <P_12>23</P_12>
+    </FaWiersz>
+  </Fa>
+</Faktura>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Simplified structure modelled on KSeF FA(3). Fictional data. -->
+<Faktura>
+  <Naglowek>
+    <KodFormularza kodSystemowy="FA (3)" wersjaSchemy="1-0E">FA</KodFormularza>
+    <WariantFormularza>3</WariantFormularza>
+    <DataWytworzeniaFa>2026-11-12T08:00:00Z</DataWytworzeniaFa>
+  </Naglowek>
+  <Podmiot1>
+    <DaneIdentyfikacyjne>
+      <NIP>3677360260</NIP>
+      <Nazwa>Vertex Networking Sp. z o.o.</Nazwa>
+    </DaneIdentyfikacyjne>
+    <Adres><KodKraju>PL</KodKraju><AdresL1>Szczecin</AdresL1></Adres>
+  </Podmiot1>
+  <Podmiot2>
+    <DaneIdentyfikacyjne>
+      <NIP>7792433421</NIP>
+      <Nazwa>Elektro-Sieć Demo S.A.</Nazwa>
+    </DaneIdentyfikacyjne>
+    <Adres><KodKraju>PL</KodKraju><AdresL1>ul. Testowa 10, 60-001 Poznań</AdresL1></Adres>
+  </Podmiot2>
+  <Fa>
+    <KodWaluty>PLN</KodWaluty>
+    <P_1>2026-11-12</P_1>
+    <P_2>FV/452/11/2026</P_2>
+    <P_13_1>22677.84</P_13_1>
+    <P_14_1>5215.90</P_14_1>
+    <P_15>27893.74</P_15>
+    <RodzajFaktury>VAT</RodzajFaktury>
+    <FaWiersz>
+      <NrWierszaFa>1</NrWierszaFa>
+      <GTIN>5900909743952</GTIN>
+      <P_7>Vertex Drukarka G381</P_7>
+      <P_8A>szt.</P_8A>
+      <P_8B>24</P_8B>
+      <P_9A>470.62</P_9A>
+      <P_11>11294.88</P_11>
+      <P_12>23</P_12>
+    </FaWiersz>
+    <FaWiersz>
+      <NrWierszaFa>2</NrWierszaFa>
+      <GTIN>5902104709528</GTIN>
+      <P_7>Vertex Słuchawki M356</P_7>
+      <P_8A>szt.</P_8A>
+      <P_8B>6</P_8B>
+      <P_9A>131.16</P_9A>
+      <P_11>786.96</P_11>
+      <P_12>23</P_12>
+    </FaWiersz>
+    <FaWiersz>
+      <NrWierszaFa>3</NrWierszaFa>
+      <GTIN>5907136959446</GTIN>
+      <P_7>Vertex Pralka D493</P_7>
+      <P_8A>szt.</P_8A>
+      <P_8B>12</P_8B>
+      <P_9A>883.00</P_9A>
+      <P_11>10596.00</P_11>
+      <P_12>23</P_12>
+    </FaWiersz>
+    <WarunkiTransakcji>
+      <Zamowienia>
+        <NrZamowienia>PO/2026/00003</NrZamowienia>
+      </Zamowienia>
+    </WarunkiTransakcji>
+  </Fa>
+</Faktura>

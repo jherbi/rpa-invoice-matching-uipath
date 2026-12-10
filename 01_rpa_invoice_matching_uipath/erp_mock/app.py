@@ -1,10 +1,12 @@
 """
-Mock ERP system for the RPA invoice matching project.
+Mock ERP system (like Symfonia, Comarch XL) for the RPA invoice matching project.
+Simplified functionality and UI for the purpose of showcasing the UiPath automation system with API connection.
+Built with Cluade Code assistance.
 
 A small web application that imitates the purchase invoice module of an ERP.
 The UiPath robot uses it in two ways:
-  - REST API  GET /api/purchase-orders/<po_number>  reads a purchase order with its goods receipt
-  - Web UI    /invoices/new                         posts an invoice through a form (UI automation)
+  - REST API  GET /api/purchase-orders/<po_number> -> reads a purchase order with its goods receipt
+  - Web UI    /invoices/new -> posts an invoice through a form (UI automation)
 
 Realistic behaviour the robot has to handle:
   - login with a session that expires after N minutes
@@ -16,7 +18,7 @@ The user interface is in Polish, because it simulates an ERP used by a Polish co
 
 Run from the repository root:
   pip install -r requirements.txt
-  python erp_mock/app.py          ->  http://127.0.0.1:5000
+  python erp_mock/app.py -> http://127.0.0.1:5000
 """
 from __future__ import annotations
 
@@ -195,7 +197,7 @@ def parse_amount(value: str) -> float:
     return float(value.replace(",", ".").replace(" ", ""))
 
 
-# ---------------------------------------------------------------- web UI ---
+# web UI
 
 @app.route("/")
 def index():
@@ -280,7 +282,7 @@ def post_invoice(v: dict) -> str:
     return document_number
 
 
-# ------------------------------------------------------------------- API ---
+# API
 
 @app.route("/api/purchase-orders/<path:po_number>")
 def api_purchase_order(po_number: str):

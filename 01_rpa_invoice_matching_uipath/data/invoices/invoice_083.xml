@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Simplified structure modelled on KSeF FA(3). Fictional data. -->
+<Faktura>
+  <Naglowek>
+    <KodFormularza kodSystemowy="FA (3)" wersjaSchemy="1-0E">FA</KodFormularza>
+    <WariantFormularza>3</WariantFormularza>
+    <DataWytworzeniaFa>2026-10-11T08:00:00Z</DataWytworzeniaFa>
+  </Naglowek>
+  <Podmiot1>
+    <DaneIdentyfikacyjne>
+      <Nazwa>Brightline Displays</Nazwa>
+    </DaneIdentyfikacyjne>
+    <Adres><KodKraju>PL</KodKraju><AdresL1>Gdańsk</AdresL1></Adres>
+  </Podmiot1>
+  <Podmiot2>
+    <DaneIdentyfikacyjne>
+      <NIP>7792433421</NIP>
+      <Nazwa>Elektro-Sieć Demo S.A.</Nazwa>
+    </DaneIdentyfikacyjne>
+    <Adres><KodKraju>PL</KodKraju><AdresL1>ul. Testowa 10, 60-001 Poznań</AdresL1></Adres>
+  </Podmiot2>
+  <Fa>
+    <KodWaluty>PLN</KodWaluty>
+    <P_1>2026-10-11</P_1>
+    <P_2>FV/439/10/2026</P_2>
+    <P_13_1>110240.08</P_13_1>
+    <P_14_1>25355.22</P_14_1>
+    <P_15>135595.30</P_15>
+    <RodzajFaktury>VAT</RodzajFaktury>
+    <FaWiersz>
+      <NrWierszaFa>1</NrWierszaFa>
+      <GTIN>5903623166588</GTIN>
+      <P_7>Brightline Smartfon C254</P_7>
+      <P_8A>szt.</P_8A>
+      <P_8B>2</P_8B>
+      <P_9A>1855.05</P_9A>
+      <P_11>3710.10</P_11>
+      <P_12>23</P_12>
+    </FaWiersz>
+    <FaWiersz>
+      <NrWierszaFa>2</NrWierszaFa>
+      <GTIN>5908687277430</GTIN>
+      <P_7>Brightline Monitor M934</P_7>
+      <P_8A>szt.</P_8A>
+      <P_8B>50</P_8B>
+      <P_9A>1819.76</P_9A>
+      <P_11>90988.00</P_11>
+      <P_12>23</P_12>
+    </FaWiersz>
+    <FaWiersz>
+      <NrWierszaFa>3</NrWierszaFa>
+      <GTIN>5903471434556</GTIN>
+      <P_7>Brightline Pralka K596</P_7>
+      <P_8A>szt.</P_8A>
+      <P_8B>6</P_8B>
+      <P_9A>2590.33</P_9A>
+      <P_11>15541.98</P_11>
+      <P_12>23</P_12>
+    </FaWiersz>
+    <WarunkiTransakcji>
+      <Zamowienia>
+        <NrZamowienia>PO/2026/00083</NrZamowienia>
+      </Zamowienia>
+    </WarunkiTransakcji>
+  </Fa>
+</Faktura>

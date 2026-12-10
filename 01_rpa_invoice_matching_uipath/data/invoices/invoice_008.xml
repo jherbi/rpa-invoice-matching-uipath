@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Simplified structure modelled on KSeF FA(3). Fictional data. -->
+<Faktura>
+  <Naglowek>
+    <KodFormularza kodSystemowy="FA (3)" wersjaSchemy="1-0E">FA</KodFormularza>
+    <WariantFormularza>3</WariantFormularza>
+    <DataWytworzeniaFa>2026-11-14T08:00:00Z</DataWytworzeniaFa>
+  </Naglowek>
+  <Podmiot1>
+    <DaneIdentyfikacyjne>
+      <NIP>2615594073</NIP>
+      <Nazwa>Kestrel Computers Sp. z o.o. Sp.k.</Nazwa>
+    </DaneIdentyfikacyjne>
+    <Adres><KodKraju>PL</KodKraju><AdresL1>Warszawa</AdresL1></Adres>
+  </Podmiot1>
+  <Podmiot2>
+    <DaneIdentyfikacyjne>
+      <NIP>7792433421</NIP>
+      <Nazwa>Elektro-Sieć Demo S.A.</Nazwa>
+    </DaneIdentyfikacyjne>
+    <Adres><KodKraju>PL</KodKraju><AdresL1>ul. Testowa 10, 60-001 Poznań</AdresL1></Adres>
+  </Podmiot2>
+  <Fa>
+    <KodWaluty>PLN</KodWaluty>
+    <P_1>2026-11-14</P_1>
+    <P_2>FV/559/11/2026</P_2>
+    <P_13_1>9535.89</P_13_1>
+    <P_14_1>2193.25</P_14_1>
+    <P_15>11729.14</P_15>
+    <RodzajFaktury>VAT</RodzajFaktury>
+    <FaWiersz>
+      <NrWierszaFa>1</NrWierszaFa>
+      <GTIN>5906763201638</GTIN>
+      <P_7>Kestrel Drukarka M299</P_7>
+      <P_8A>szt.</P_8A>
+      <P_8B>7</P_8B>
+      <P_9A>419.31</P_9A>
+      <P_11>2935.17</P_11>
+      <P_12>23</P_12>
+    </FaWiersz>
+    <FaWiersz>
+      <NrWierszaFa>2</NrWierszaFa>
+      <GTIN>5900831727884</GTIN>
+      <P_7>Kestrel Router K575</P_7>
+      <P_8A>szt.</P_8A>
+      <P_8B>12</P_8B>
+      <P_9A>403.45</P_9A>
+      <P_11>4841.40</P_11>
+      <P_12>23</P_12>
+    </FaWiersz>
+    <FaWiersz>
+      <NrWierszaFa>3</NrWierszaFa>
+      <GTIN>5903320037914</GTIN>
+      <P_7>Kestrel Słuchawki X417</P_7>
+      <P_8A>szt.</P_8A>
+      <P_8B>4</P_8B>
+      <P_9A>439.83</P_9A>
+      <P_11>1759.32</P_11>
+      <P_12>23</P_12>
+    </FaWiersz>
+    <WarunkiTransakcji>
+      <Zamowienia>
+        <NrZamowienia>PO/2026/00008</NrZamowienia>
+      </Zamowienia>
+    </WarunkiTransakcji>
+  </Fa>
+</Faktura>

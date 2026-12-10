@@ -1,13 +1,15 @@
 """
 Generate fictional test data for the RPA invoice matching project.
+Built with Cluade Code assistance.
 
 Creates (in the output directory, default: ./data):
-  erp.db                  SQLite database of the mock ERP: suppliers, products,
-                          purchase orders (PO), goods receipts (GR) and postings
-  invoices/*.xml          purchase invoices in a simplified structure modelled on
-                          the Polish KSeF FA(3) e-invoice schema (content in Polish)
-  expected_results.csv    expected outcome for every invoice, used to measure
-                          the robot's accuracy
+  erp.db
+  invoices/*.xml
+  expected_results.csv
+
+SQLite database of the mock ERP: suppliers, products, purchase orders (PO), goods receipts (GR) and postings                          
+purchase invoices in a simplified structure modelled on the Polish KSeF FA(3) e-invoice schema (content in Polish)
+expected outcome for every invoice, used to measure the robot's accuracy
 
 All companies, tax IDs, products and amounts are fictional.
 The same --seed always produces the same data set.

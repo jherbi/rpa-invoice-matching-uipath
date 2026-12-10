@@ -1,0 +1,101 @@
+﻿file;invoice_number;supplier_tax_id;po_number;scenario;expected_result;description
+invoice_001.xml;FV/505/10/2026;8940265425;PO/2026/00001;OK_WITHIN_TOLERANCE;POST;Unit price slightly higher than PO but within tolerance
+invoice_002.xml;FV/863/10/2026;7532871012;PO/2026/00002;PRICE_ABOVE_TOLERANCE;EXCEPTION;Unit price higher than PO beyond tolerance
+invoice_003.xml;FV/452/11/2026;3677360260;PO/2026/00003;OK;POST;Invoice matches PO and goods receipt
+invoice_004.xml;FV/161/10/2026;1310518341;PO/2026/00004;OK;POST;Invoice matches PO and goods receipt
+invoice_005.xml;FV/452/11/2026;3677360260;PO/2026/00003;DUPLICATE;EXCEPTION;Same invoice sent twice (duplicate) (copy of invoice_003.xml)
+invoice_006.xml;FV/518/11/2026;8182278247;PO/2026/00006;OK;POST;Invoice matches PO and goods receipt
+invoice_007.xml;FV/884/11/2026;1097882087;PO/2026/00007;PRICE_ABOVE_TOLERANCE;EXCEPTION;Unit price higher than PO beyond tolerance
+invoice_008.xml;FV/559/11/2026;2615594073;PO/2026/00008;QTY_ABOVE_RECEIPT;EXCEPTION;Invoiced quantity higher than quantity received
+invoice_009.xml;FV/777/10/2026;1598262042;PO/2026/00009;OK;POST;Invoice matches PO and goods receipt
+invoice_010.xml;FV/456/11/2026;8468723436;PO/2026/00010;OK_MISSING_TAX_ID;POST;No supplier tax ID, supplier must be matched by name (fuzzy)
+invoice_011.xml;FV/518/11/2026;8182278247;PO/2026/00006;DUPLICATE;EXCEPTION;Same invoice sent twice (duplicate) (copy of invoice_006.xml)
+invoice_012.xml;FV/845/10/2026;1305641398;PO/2026/00012;OK;POST;Invoice matches PO and goods receipt
+invoice_013.xml;FV/874/10/2026;1097882087;PO/2026/00013;PRICE_ABOVE_TOLERANCE;EXCEPTION;Unit price higher than PO beyond tolerance
+invoice_014.xml;FV/836/10/2026;1133890832;PO/2026/00014;OK;POST;Invoice matches PO and goods receipt
+invoice_015.xml;FV/943/11/2026;1305641398;PO/2026/00015;OK;POST;Invoice matches PO and goods receipt
+invoice_016.xml;FV/454/11/2026;1097882087;PO/2026/00016;OK;POST;Invoice matches PO and goods receipt
+invoice_017.xml;FV/996/11/2026;2316475254;PO/2026/00017;OK;POST;Invoice matches PO and goods receipt
+invoice_018.xml;FV/776/10/2026;8468723436;PO/2026/00018;OK;POST;Invoice matches PO and goods receipt
+invoice_019.xml;FV/116/10/2026;6107991189;PO/2026/00019;OK_NAME_TYPO;POST;Supplier name has a typo, tax ID is correct
+invoice_020.xml;FV/708/10/2026;3427868017;PO/2026/00020;OK;POST;Invoice matches PO and goods receipt
+invoice_021.xml;FV/788/10/2026;1305641398;PO/2026/00021;OK;POST;Invoice matches PO and goods receipt
+invoice_022.xml;FV/145/10/2026;1598262042;PO/2026/00022;OK;POST;Invoice matches PO and goods receipt
+invoice_023.xml;FV/652/11/2026;6107991189;PO/2026/00023;OK;POST;Invoice matches PO and goods receipt
+invoice_024.xml;FV/894/10/2026;5124118241;PO/2026/00024;PRICE_ABOVE_TOLERANCE;EXCEPTION;Unit price higher than PO beyond tolerance
+invoice_025.xml;FV/836/10/2026;1133890832;PO/2026/00014;DUPLICATE;EXCEPTION;Same invoice sent twice (duplicate) (copy of invoice_014.xml)
+invoice_026.xml;FV/849/10/2026;2361939900;PO/2026/00026;PRICE_ABOVE_TOLERANCE;EXCEPTION;Unit price higher than PO beyond tolerance
+invoice_027.xml;FV/938/11/2026;2316475254;PO/2026/00027;PRICE_ABOVE_TOLERANCE;EXCEPTION;Unit price higher than PO beyond tolerance
+invoice_028.xml;FV/776/11/2026;2489325287;PO/2026/00028;QTY_ABOVE_RECEIPT;EXCEPTION;Invoiced quantity higher than quantity received
+invoice_029.xml;FV/162/11/2026;5514627045;PO/2026/00029;OK;POST;Invoice matches PO and goods receipt
+invoice_030.xml;FV/537/11/2026;6107991189;PO/2026/00030;OK_NAME_TYPO;POST;Supplier name has a typo, tax ID is correct
+invoice_031.xml;FV/116/10/2026;6107991189;PO/2026/00019;DUPLICATE;EXCEPTION;Same invoice sent twice (duplicate) (copy of invoice_019.xml)
+invoice_032.xml;FV/426/10/2026;2928327645;PO/2026/00032;PRICE_ABOVE_TOLERANCE;EXCEPTION;Unit price higher than PO beyond tolerance
+invoice_033.xml;FV/288/11/2026;5124118241;PO/2026/00033;OK;POST;Invoice matches PO and goods receipt
+invoice_034.xml;FV/330/11/2026;4487401648;PO/2026/00034;OK;POST;Invoice matches PO and goods receipt
+invoice_035.xml;FV/247/10/2026;3427868017;PO/2026/00035;QTY_ABOVE_RECEIPT;EXCEPTION;Invoiced quantity higher than quantity received
+invoice_036.xml;FV/526/10/2026;6135427845;PO/2026/00036;OK_NAME_TYPO;POST;Supplier name has a typo, tax ID is correct
+invoice_037.xml;FV/308/10/2026;8940265425;PO/2026/00037;OK;POST;Invoice matches PO and goods receipt
+invoice_038.xml;FV/560/11/2026;1133890832;PO/2026/00038;OK_MISSING_TAX_ID;POST;No supplier tax ID, supplier must be matched by name (fuzzy)
+invoice_039.xml;FV/949/11/2026;5514627045;PO/2026/00039;OK;POST;Invoice matches PO and goods receipt
+invoice_040.xml;FV/486/11/2026;1305641398;PO/2026/00040;OK;POST;Invoice matches PO and goods receipt
+invoice_041.xml;FV/292/11/2026;8182278247;PO/2026/00041;QTY_ABOVE_RECEIPT;EXCEPTION;Invoiced quantity higher than quantity received
+invoice_042.xml;FV/440/10/2026;2489325287;PO/2026/00042;OK;POST;Invoice matches PO and goods receipt
+invoice_043.xml;FV/115/11/2026;1598262042;PO/2026/93113;UNKNOWN_PO;EXCEPTION;Purchase order number does not exist in ERP
+invoice_044.xml;FV/220/11/2026;2928327645;PO/2026/93974;UNKNOWN_PO;EXCEPTION;Purchase order number does not exist in ERP
+invoice_045.xml;FV/820/10/2026;8182278247;PO/2026/00045;OK_WITHIN_TOLERANCE;POST;Unit price slightly higher than PO but within tolerance
+invoice_046.xml;FV/345/10/2026;3427868017;PO/2026/00046;OK;POST;Invoice matches PO and goods receipt
+invoice_047.xml;FV/489/10/2026;2615594073;PO/2026/00047;PRICE_ABOVE_TOLERANCE;EXCEPTION;Unit price higher than PO beyond tolerance
+invoice_048.xml;FV/367/11/2026;9299737636;PO/2026/00048;OK;POST;Invoice matches PO and goods receipt
+invoice_049.xml;FV/609/11/2026;2361939900;PO/2026/00049;OK;POST;Invoice matches PO and goods receipt
+invoice_050.xml;FV/839/10/2026;8468723436;PO/2026/00050;OK;POST;Invoice matches PO and goods receipt
+invoice_051.xml;FV/427/10/2026;6107991189;PO/2026/00051;PRICE_ABOVE_TOLERANCE;EXCEPTION;Unit price higher than PO beyond tolerance
+invoice_052.xml;FV/676/10/2026;2316475254;PO/2026/00052;OK;POST;Invoice matches PO and goods receipt
+invoice_053.xml;FV/116/10/2026;8672423886;PO/2026/00053;OK_WITHIN_TOLERANCE;POST;Unit price slightly higher than PO but within tolerance
+invoice_054.xml;FV/698/11/2026;2333872621;PO/2026/00054;OK_NAME_TYPO;POST;Supplier name has a typo, tax ID is correct
+invoice_055.xml;FV/437/11/2026;5124118241;PO/2026/00055;OK;POST;Invoice matches PO and goods receipt
+invoice_056.xml;FV/953/10/2026;8468723436;PO/2026/00056;OK;POST;Invoice matches PO and goods receipt
+invoice_057.xml;FV/770/11/2026;6135427845;PO/2026/00057;OK;POST;Invoice matches PO and goods receipt
+invoice_058.xml;FV/941/10/2026;4315098394;PO/2026/00058;OK;POST;Invoice matches PO and goods receipt
+invoice_059.xml;FV/757/11/2026;9543534621;PO/2026/97550;UNKNOWN_PO;EXCEPTION;Purchase order number does not exist in ERP
+invoice_060.xml;FV/914/10/2026;2669784803;PO/2026/00060;OK;POST;Invoice matches PO and goods receipt
+invoice_061.xml;FV/837/10/2026;1133890832;PO/2026/00061;OK;POST;Invoice matches PO and goods receipt
+invoice_062.xml;FV/655/11/2026;2928327645;PO/2026/00062;OK;POST;Invoice matches PO and goods receipt
+invoice_063.xml;FV/959/10/2026;3427868017;PO/2026/00063;OK;POST;Invoice matches PO and goods receipt
+invoice_064.xml;FV/784/11/2026;2928327645;PO/2026/90104;UNKNOWN_PO;EXCEPTION;Purchase order number does not exist in ERP
+invoice_065.xml;FV/962/11/2026;7532871012;PO/2026/00065;OK;POST;Invoice matches PO and goods receipt
+invoice_066.xml;FV/254/10/2026;9543534621;PO/2026/00066;OK;POST;Invoice matches PO and goods receipt
+invoice_067.xml;FV/566/11/2026;5514627045;PO/2026/00067;OK;POST;Invoice matches PO and goods receipt
+invoice_068.xml;FV/753/11/2026;5124118241;PO/2026/00068;OK;POST;Invoice matches PO and goods receipt
+invoice_069.xml;FV/106/10/2026;6107991189;PO/2026/00069;OK_MISSING_TAX_ID;POST;No supplier tax ID, supplier must be matched by name (fuzzy)
+invoice_070.xml;FV/839/10/2026;1133890832;PO/2026/00070;OK;POST;Invoice matches PO and goods receipt
+invoice_071.xml;FV/393/11/2026;2849593105;PO/2026/00071;OK;POST;Invoice matches PO and goods receipt
+invoice_072.xml;FV/814/11/2026;1310518341;PO/2026/00072;OK;POST;Invoice matches PO and goods receipt
+invoice_073.xml;FV/283/11/2026;6701543038;PO/2026/00073;PRICE_ABOVE_TOLERANCE;EXCEPTION;Unit price higher than PO beyond tolerance
+invoice_074.xml;FV/346/10/2026;9543534621;PO/2026/00074;OK;POST;Invoice matches PO and goods receipt
+invoice_075.xml;FV/358/10/2026;2928327645;PO/2026/00075;OK_NAME_TYPO;POST;Supplier name has a typo, tax ID is correct
+invoice_076.xml;FV/180/11/2026;6701543038;PO/2026/00076;PRICE_ABOVE_TOLERANCE;EXCEPTION;Unit price higher than PO beyond tolerance
+invoice_077.xml;FV/349/10/2026;1310518341;PO/2026/00077;OK;POST;Invoice matches PO and goods receipt
+invoice_078.xml;FV/947/11/2026;1097882087;PO/2026/00078;OK;POST;Invoice matches PO and goods receipt
+invoice_079.xml;FV/978/10/2026;1305641398;PO/2026/00079;OK_MISSING_TAX_ID;POST;No supplier tax ID, supplier must be matched by name (fuzzy)
+invoice_080.xml;FV/486/11/2026;9299737636;PO/2026/00080;OK;POST;Invoice matches PO and goods receipt
+invoice_081.xml;FV/109/10/2026;7532871012;PO/2026/00081;OK;POST;Invoice matches PO and goods receipt
+invoice_082.xml;FV/965/10/2026;9543534621;PO/2026/00082;OK;POST;Invoice matches PO and goods receipt
+invoice_083.xml;FV/439/10/2026;2849593105;PO/2026/00083;OK_MISSING_TAX_ID;POST;No supplier tax ID, supplier must be matched by name (fuzzy)
+invoice_084.xml;FV/988/10/2026;1133890832;PO/2026/00084;OK;POST;Invoice matches PO and goods receipt
+invoice_085.xml;FV/176/11/2026;6701543038;PO/2026/00085;OK;POST;Invoice matches PO and goods receipt
+invoice_086.xml;FV/677/11/2026;1598262042;PO/2026/00086;QTY_ABOVE_RECEIPT;EXCEPTION;Invoiced quantity higher than quantity received
+invoice_087.xml;FV/422/10/2026;1598262042;;MISSING_PO;EXCEPTION;Invoice has no purchase order number
+invoice_088.xml;FV/701/10/2026;3427868017;PO/2026/96525;UNKNOWN_PO;EXCEPTION;Purchase order number does not exist in ERP
+invoice_089.xml;FV/406/11/2026;8182278247;;MISSING_PO;EXCEPTION;Invoice has no purchase order number
+invoice_090.xml;FV/680/10/2026;2669784803;PO/2026/00090;OK_NAME_TYPO;POST;Supplier name has a typo, tax ID is correct
+invoice_091.xml;FV/857/11/2026;2316475254;PO/2026/00091;OK;POST;Invoice matches PO and goods receipt
+invoice_092.xml;FV/805/10/2026;4315098394;PO/2026/00092;PRICE_ABOVE_TOLERANCE;EXCEPTION;Unit price higher than PO beyond tolerance
+invoice_093.xml;FV/845/10/2026;1305641398;PO/2026/00012;DUPLICATE;EXCEPTION;Same invoice sent twice (duplicate) (copy of invoice_012.xml)
+invoice_094.xml;FV/337/10/2026;2361939900;PO/2026/00094;OK;POST;Invoice matches PO and goods receipt
+invoice_095.xml;FV/887/10/2026;2316475254;PO/2026/00095;OK;POST;Invoice matches PO and goods receipt
+invoice_096.xml;FV/655/11/2026;2928327645;PO/2026/00062;DUPLICATE;EXCEPTION;Same invoice sent twice (duplicate) (copy of invoice_062.xml)
+invoice_097.xml;FV/379/10/2026;6107991189;PO/2026/00097;OK;POST;Invoice matches PO and goods receipt
+invoice_098.xml;FV/464/11/2026;1133890832;PO/2026/00098;OK;POST;Invoice matches PO and goods receipt
+invoice_099.xml;FV/796/10/2026;1097882087;PO/2026/00099;OK;POST;Invoice matches PO and goods receipt
+invoice_100.xml;FV/733/10/2026;1310518341;PO/2026/00100;OK;POST;Invoice matches PO and goods receipt
