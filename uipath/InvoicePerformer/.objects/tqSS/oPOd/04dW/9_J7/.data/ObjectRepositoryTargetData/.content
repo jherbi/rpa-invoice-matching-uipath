@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="VPkt_aRMcUSeg0HqmhNljg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="127.0.0.1/login" DesignTimeRectangle="518, 383, 80, 31" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='btn-login' tag='BUTTON' /&gt;" Guid="87abffc0-81b5-425a-bc2d-d4492c2ddb95" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Logowanie – DemoERP' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="6e053b01d488b79b842b5fcd555c0c9d.jpg" xmlns="">0qW7gCi5nEEKRt9YStpbAJg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

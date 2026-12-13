@@ -4,7 +4,8 @@
 	"logF_BusinessProcessName": "InvoiceMatching",
   	"ErpApiUrl": "http://127.0.0.1:5000/api/purchase-orders/",
   	"ErpApiKeyCredential": "ERP_ApiKey",
-  	"PriceTolerancePercent": 2
+  	"PriceTolerancePercent": 2,
+    "ErpBaseUrl": "http://127.0.0.1:5000"
   },
   "Constants": {
     "MaxRetryNumber": 0,

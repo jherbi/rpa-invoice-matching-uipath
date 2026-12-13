@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge Logowanie – DemoERP",
+  "Type": "Screen",
+  "Id": "04dWlUm2DkSnxpb8ksbXFg",
+  "Reference": "9hlBIugpkUiR2XUUMCM3JQ/04dWlUm2DkSnxpb8ksbXFg",
+  "ParentRef": "9hlBIugpkUiR2XUUMCM3JQ/oPOdBiob-Eq9gpAFUCfWvw",
+  "Created": "2026-12-13T17:30:37.2451542Z",
+  "Updated": "2026-12-13T17:30:37.2451542Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

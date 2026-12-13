@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Zaloguj",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "9_J7iLGkJEyCYxljF-AzPA",
+  "Reference": "9hlBIugpkUiR2XUUMCM3JQ/9_J7iLGkJEyCYxljF-AzPA",
+  "ParentRef": "9hlBIugpkUiR2XUUMCM3JQ/04dWlUm2DkSnxpb8ksbXFg",
+  "Created": "2026-12-13T17:45:33.168362Z",
+  "Updated": "2026-12-13T17:45:33.168362Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

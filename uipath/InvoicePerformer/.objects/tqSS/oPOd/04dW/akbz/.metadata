@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Zalogowany rpa.invoice…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "akbzP-qHWUqNG04m9zncjg",
+  "Reference": "9hlBIugpkUiR2XUUMCM3JQ/akbzP-qHWUqNG04m9zncjg",
+  "ParentRef": "9hlBIugpkUiR2XUUMCM3JQ/04dWlUm2DkSnxpb8ksbXFg",
+  "Created": "2026-12-13T17:46:31.0568208Z",
+  "Updated": "2026-12-13T17:46:31.0568208Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
