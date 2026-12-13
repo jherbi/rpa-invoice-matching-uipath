@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="r1-_9TlE30yC2lgkgPYtkA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="127.0.0.1/invoices/new" DesignTimeRectangle="518, 181, 900, 41" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='msg-success' tag='DIV' /&gt;" Guid="1e27cf17-29bb-49cf-8ff7-7cc44459fb71" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Zaksięgowano – DemoERP' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="6ff9361e191807283868eda0617ffbff.jpg" xmlns="">0qeMjy6RYoEuwpqNTPXvk7A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

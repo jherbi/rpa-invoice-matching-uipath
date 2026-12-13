@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Faktura zaksięgowana. N…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "hAad2Y5Q0UuGSDpqsqn5CA",
+  "Reference": "9hlBIugpkUiR2XUUMCM3JQ/hAad2Y5Q0UuGSDpqsqn5CA",
+  "ParentRef": "9hlBIugpkUiR2XUUMCM3JQ/JKMtlSeTIk-Ivii4yjFIQw",
+  "Created": "2026-12-13T18:55:33.5088804Z",
+  "Updated": "2026-12-13T18:55:33.5088804Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

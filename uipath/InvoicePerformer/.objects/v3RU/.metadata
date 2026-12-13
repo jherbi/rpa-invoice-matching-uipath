@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge Nowa faktura – DemoERP",
+  "Type": "App",
+  "Id": "v3RUo9UAc0OCyCEB8LF5Hw",
+  "Reference": "9hlBIugpkUiR2XUUMCM3JQ/v3RUo9UAc0OCyCEB8LF5Hw",
+  "Created": "2026-12-13T18:41:50.7537505Z",
+  "Updated": "2026-12-13T18:41:50.7537505Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

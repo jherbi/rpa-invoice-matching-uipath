@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="sa9gLgem406iP3UrjqMyUw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="127.0.0.1/invoices/new" DesignTimeRectangle="518, 398, 298, 29" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='invoice_date' tag='INPUT' type='' class='' aaname='Data faktury (RRRR-MM-DD)' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="b4f53e22-bbae-404e-9c5e-0d47edd4c4e0" IsResponsive="True" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Nowa faktura – DemoERP' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="518, 377, 900, 21" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Data faktury (RRRR-MM-DD)' tag='LABEL' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Data faktury (RRRR-MM-DD)' /&gt;" Guid="7311c9f9-d59a-402b-bb99-c2deb9421a82" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="9940af07827a2bb900aedca9d1c3f015.jpg" xmlns="">07vTWOIYaPEyJNEeNNaDVLg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

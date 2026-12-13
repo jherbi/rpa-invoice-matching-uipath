@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Nowa faktura",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "TY7dE22xKk6m8DYLgMxyFA",
+  "Reference": "9hlBIugpkUiR2XUUMCM3JQ/TY7dE22xKk6m8DYLgMxyFA",
+  "ParentRef": "9hlBIugpkUiR2XUUMCM3JQ/JKMtlSeTIk-Ivii4yjFIQw",
+  "Created": "2026-12-13T19:38:25.9277122Z",
+  "Updated": "2026-12-13T19:38:25.9277122Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

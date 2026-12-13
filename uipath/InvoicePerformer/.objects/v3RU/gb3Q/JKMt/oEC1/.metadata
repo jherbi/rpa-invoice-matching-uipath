@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Kwota netto",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "oEC1JXk1h0ijFN3uSn3XHA",
+  "Reference": "9hlBIugpkUiR2XUUMCM3JQ/oEC1JXk1h0ijFN3uSn3XHA",
+  "ParentRef": "9hlBIugpkUiR2XUUMCM3JQ/JKMtlSeTIk-Ivii4yjFIQw",
+  "Created": "2026-12-13T18:47:06.0570826Z",
+  "Updated": "2026-12-13T18:47:06.0570826Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

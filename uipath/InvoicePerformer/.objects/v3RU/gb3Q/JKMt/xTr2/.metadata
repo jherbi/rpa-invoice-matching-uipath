@@ -1,0 +1,14 @@
+﻿{
+  "Name": "NIP dostawcy",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "xTr2i3OtBkG5Y1Zt4LOlYw",
+  "Reference": "9hlBIugpkUiR2XUUMCM3JQ/xTr2i3OtBkG5Y1Zt4LOlYw",
+  "ParentRef": "9hlBIugpkUiR2XUUMCM3JQ/JKMtlSeTIk-Ivii4yjFIQw",
+  "Created": "2026-12-13T18:44:32.5555573Z",
+  "Updated": "2026-12-13T18:44:32.5555573Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -101,7 +101,7 @@
       <AssemblyReference>WindowsBase</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence sap2010:Annotation.AnnotationText="Open applications used in the process and do necessary initialization procedures (e.g., login)." DisplayName="Initialize All Applications" sap:VirtualizedContainerService.HintSize="1281,2082" sap2010:WorkflowViewState.IdRef="Sequence_2">
+  <Sequence sap2010:Annotation.AnnotationText="Open applications used in the process and do necessary initialization procedures (e.g., login)." DisplayName="Initialize All Applications" sap:VirtualizedContainerService.HintSize="1281,2205" sap2010:WorkflowViewState.IdRef="Sequence_2">
     <Sequence.Variables>
       <Variable x:TypeArguments="x:String" Name="strErpUser" />
       <Variable x:TypeArguments="ss:SecureString" Name="secErpPassword" />
@@ -136,18 +136,25 @@
         </OutArgument>
       </ui:GetRobotCredential.Username>
     </ui:GetRobotCredential>
-    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Edge Logowanie – DemoERP" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="688,1677" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" ScopeGuid="f1c00852-5bc0-4639-9224-a12e33c119e1" Version="V2">
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Edge Logowanie – DemoERP" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="688,1800" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" ScopeGuid="f1c00852-5bc0-4639-9224-a12e33c119e1" Version="V2">
       <uix:NApplicationCard.Body>
         <ActivityAction x:TypeArguments="x:Object">
           <ActivityAction.Argument>
             <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
           </ActivityAction.Argument>
-          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="686,1482" sap2010:WorkflowViewState.IdRef="Sequence_3">
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="686,1605" sap2010:WorkflowViewState.IdRef="Sequence_3">
             <sap:WorkflowViewStateService.ViewState>
               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
+            <uix:NGoToUrl DisplayName="Go To URL - " sap:VirtualizedContainerService.HintSize="652,123" sap2010:WorkflowViewState.IdRef="NGoToUrl_1" ScopeIdentifier="f1c00852-5bc0-4639-9224-a12e33c119e1" Version="V5">
+              <uix:NGoToUrl.Url>
+                <InArgument x:TypeArguments="x:String">
+                  <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_12">in_Config["ErpBaseUrl"].ToString() + "/login"</CSharpValue>
+                </InArgument>
+              </uix:NGoToUrl.Url>
+            </uix:NGoToUrl>
             <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Login'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,246" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="DebuggerApi" ScopeIdentifier="f1c00852-5bc0-4639-9224-a12e33c119e1" Version="V5">
               <uix:NTypeInto.Target>
                 <uix:TargetAnchorable BrowserURL="127.0.0.1/login" ContentHash="z7HcC1Hn6UGOC97N2oSITg" DesignTimeRectangle="518, 274, 298, 29" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='username' tag='INPUT' type='' class='' aaname='Login' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="33f767e6-217f-4681-83b8-88d0c991c9b1" InformativeScreenshot="82da5736da51e717d8ce8f71380f9aba.jpg" IsResponsive="True" Reference="9hlBIugpkUiR2XUUMCM3JQ/OQ5pQ9tZnkqK57B5NwkKHA" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Logowanie – DemoERP' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">

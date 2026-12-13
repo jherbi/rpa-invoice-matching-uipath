@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Numer faktury",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "1Z4YL2vs6kKMGcccuzfgyA",
+  "Reference": "9hlBIugpkUiR2XUUMCM3JQ/1Z4YL2vs6kKMGcccuzfgyA",
+  "ParentRef": "9hlBIugpkUiR2XUUMCM3JQ/JKMtlSeTIk-Ivii4yjFIQw",
+  "Created": "2026-12-13T18:45:05.4653752Z",
+  "Updated": "2026-12-13T18:45:05.4653752Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

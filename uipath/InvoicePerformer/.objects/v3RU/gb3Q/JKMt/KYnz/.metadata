@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Kwota VAT",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "KYnzFxF9v02HzUUxYnVG7A",
+  "Reference": "9hlBIugpkUiR2XUUMCM3JQ/KYnzFxF9v02HzUUxYnVG7A",
+  "ParentRef": "9hlBIugpkUiR2XUUMCM3JQ/JKMtlSeTIk-Ivii4yjFIQw",
+  "Created": "2026-12-13T18:47:52.9474805Z",
+  "Updated": "2026-12-13T18:47:52.9474805Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

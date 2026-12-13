@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Data faktury (RRRR-MM-D…",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "R-FiAtsIt0GYn2v_RZoRDA",
+  "Reference": "9hlBIugpkUiR2XUUMCM3JQ/R-FiAtsIt0GYn2v_RZoRDA",
+  "ParentRef": "9hlBIugpkUiR2XUUMCM3JQ/JKMtlSeTIk-Ivii4yjFIQw",
+  "Created": "2026-12-13T18:45:33.8459303Z",
+  "Updated": "2026-12-13T18:45:33.8459303Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

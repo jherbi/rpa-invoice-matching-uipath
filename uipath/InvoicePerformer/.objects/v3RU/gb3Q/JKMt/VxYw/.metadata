@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Wszystkie pola są wymag…(1)",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "VxYwlIpDkEWTniefLf8BTg",
+  "Reference": "9hlBIugpkUiR2XUUMCM3JQ/VxYwlIpDkEWTniefLf8BTg",
+  "ParentRef": "9hlBIugpkUiR2XUUMCM3JQ/JKMtlSeTIk-Ivii4yjFIQw",
+  "Created": "2026-12-13T19:01:37.3897692Z",
+  "Updated": "2026-12-13T19:01:37.3897692Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
