@@ -1006,7 +1006,7 @@
                       <uix:NCheckState.IfExists>
                         <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="650,317" sap2010:WorkflowViewState.IdRef="Sequence_25">
                           <Sequence.Variables>
-                            <Variable x:TypeArguments="ui:UiElement" Name="strErpError" />
+                            <Variable x:TypeArguments="x:String" Name="strErpError" />
                           </Sequence.Variables>
                           <sap:WorkflowViewStateService.ViewState>
                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
@@ -1014,14 +1014,14 @@
                             </scg:Dictionary>
                           </sap:WorkflowViewStateService.ViewState>
                           <uix:NGetText DisplayName="Get Text 'Wszystkie pola są wymag…(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,143" sap2010:WorkflowViewState.IdRef="NGetText_2" ScopeIdentifier="e431b63c-42e4-4585-a560-7318d6741aa2" Version="V5">
-                            <uix:NGetText.OutUiElement>
-                              <OutArgument x:TypeArguments="ui:UiElement">
-                                <CSharpReference x:TypeArguments="ui:UiElement" sap2010:WorkflowViewState.IdRef="CSharpReference`1_26">strErpError</CSharpReference>
-                              </OutArgument>
-                            </uix:NGetText.OutUiElement>
                             <uix:NGetText.Target>
                               <uix:TargetAnchorable BrowserURL="127.0.0.1/invoices/new" ContentHash="kg7rt6mCjEi1gcjONwnk3w" DesignTimeRectangle="518, 253, 900, 41" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='msg-error' tag='DIV' /&gt;" Guid="1769ee10-8942-43e0-8038-84329dc5d9af" InformativeScreenshot="f5031bb17bfe64279728c023fa5d4309.jpg" Reference="9hlBIugpkUiR2XUUMCM3JQ/VxYwlIpDkEWTniefLf8BTg" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Nowa faktura – DemoERP' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
                             </uix:NGetText.Target>
+                            <uix:NGetText.TextString>
+                              <OutArgument x:TypeArguments="x:String">
+                                <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_28">strErpError</CSharpReference>
+                              </OutArgument>
+                            </uix:NGetText.TextString>
                           </uix:NGetText>
                           <Throw sap:VirtualizedContainerService.HintSize="616,114" sap2010:WorkflowViewState.IdRef="Throw_9">
                             <InArgument x:TypeArguments="s:Exception">
