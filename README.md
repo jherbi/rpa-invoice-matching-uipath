@@ -30,12 +30,12 @@ Robot loguje się do ERP i księguje faktury przez formularz w przeglądarce.
 Każda faktura to osobna pozycja w kolejce z własnym statusem. Faktury zaksięgowane mają status
 *Successful*, a faktury z rozbieżnościami *Failed* z typem **Business Exception** i opisem przyczyny, gotowym dla księgowości.
 
-![Pozycje kolejki](docs\images\01_orchestrator_queue_results.png)
+![Pozycje kolejki](docs/images\01_orchestrator_queue_results.png)
 
 
 ### 3. Oszczędność czasu
 
-![Oszczędność czasu](docs\images\02_presentation.png)
+![Oszczędność czasu](docs/images/02_presentation.png)
 
 | Miara | Wynik |
 | --- | --- |
@@ -51,7 +51,7 @@ Na koniec przebiegu robot zapisuje raport Excel z wynikiem każdej faktury: plik
 NIP dostawcy, status (*Zaksięgowana* / *Do wyjaśnienia*) i powód. Księgowość dostaje jedną listę
 faktur do wyjaśnienia, z opisem problemu przy każdej, bez logowania do Orchestratora.
 
-![Raport Excel dla księgowości](docs\images\03_excel_report.png)
+![Raport Excel dla księgowości](docs/images/03_excel_report.png)
 
 ---
 
