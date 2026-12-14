@@ -3,6 +3,7 @@ data/*
 !data/invoices/
 !data/expected_results.csv
 uipath/InvoicePerformer/Reports/
+uipath/InvoicePerformer/Exceptions_Screenshots/
 
 # Python
 __pycache__/
