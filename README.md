@@ -14,7 +14,7 @@ zafakturowano tyle, ile faktycznie dotarło). Ręcznie oznacza to:
 - przepisanie danych z faktury do formularza księgowania,
 - przy setkach faktur miesięcznie: godziny powtarzalnej pracy, ryzyko pomyłki przy przepisywaniu i opóźnienia.
 
-Mój pomiar: **2 minuty 44 sekundy na jedną fakturę**, najszybszą metodą (kopiuj-wklej).
+Mój pomiar: **2 minuty 44 sekundy na jedną fakturę**, najszybszą metodą (kopiuj-wklej) wprowadzając wartości do ERP wraz z weryfikacją zgodności zamówienia z fakturą.
 
 ## Opis projektu
 
@@ -35,15 +35,11 @@ Każda faktura to osobna pozycja w kolejce z własnym statusem. Faktury zaksięg
 
 ### 3. Oszczędność czasu
 
+**Scenariusz:** 2 000 faktur miesięcznie, przy 70% faktur księgowanych automatycznie. Pozostałe 30% przekazywane do księgowości z powodem niezgodności, do ręcznej weryfikacji.
+
 ![Oszczędność czasu](docs/images/02_presentation.png)
 
-| Miara | Wynik |
-| --- | --- |
-| Faktury w teście | 100 (70 zaksięgowanych, 30 do wyjaśnienia) |
-| Zgodność z oczekiwanymi wynikami | 100% |
-| Czas robota | ~12 s na fakturę (100 faktur w 20:02 min) |
-| Czas ręczny | 2:44 min na fakturę |
-| Czas pracy księgowości (2 000 faktur / mies.) | 91 h → 32 h (−65%) |
+**Czas przetworzenia faktury przez robota jest różny w zależności od mocy obliczeniowej maszyny na której jest uruchomiony.*
 
 ### 4. Raport Excel dla księgowości
 
@@ -71,7 +67,7 @@ flowchart TD
     F -- nie --> BE
     F -- tak --> G{"Dostawca zgodny?<br/>NIP lub nazwa (Levenshtein ≥ 0.8)"}
     G -- nie --> BE
-    G -- tak --> H{"3-way match:<br/>cena w tolerancji 2%<br/>ilość ≤ przyjęta"}
+    G -- tak --> H{"3-way match:<br/>cena maks. 2% wyższa niż w zamówieniu? zafakturowano nie więcej sztuk, niż przyjęto do magazynu?"}
     H -- nie --> BE
     H -- tak --> I["Księgowanie w ERP<br/>formularz w przeglądarce"]
     I --> J{"Odpowiedź ERP"}
@@ -86,10 +82,10 @@ flowchart TD
 1. **InvoiceDispatcher** czyta faktury XML (uproszczona struktura KSeF FA(3): `P_2` numer faktury, `P_13_1`/`P_14_1`/`P_15` kwoty, `FaWiersz` pozycje, `NrZamowienia` numer PO) z folderu i dodaje je do kolejki `PurchaseInvoices`
    (referencja = nazwa pliku, unikalna, więc ta sama faktura nie trafi do kolejki dwa razy).
 2. **InvoicePerformer** (REFramework) loguje się do ERP i przetwarza kolejkę po jednej fakturze:
-   - pobiera zamówienie i przyjęcie towaru przez REST API (szybki i stabilny odczyt),
-   - sprawdza reguły biznesowe (tabela niżej),
-   - zgodną fakturę wpisuje do formularza ERP i odczytuje numer dokumentu,
-   - niezgodną oznacza jako Business Exception z opisem przyczyny po polsku.
+   - pobiera zamówienie i przyjęcie towaru przez REST API (szybki i stabilny odczyt)
+   - sprawdza reguły biznesowe (tabela niżej)
+   - zgodną fakturę wpisuje do formularza ERP i odczytuje numer dokumentu
+   - niezgodną oznacza jako Business Exception
 3. Na końcu przebiegu robot tworzy **raport Excel** z wynikiem każdej faktury.
 
 ### Reguły biznesowe i obsługa wyjątków
