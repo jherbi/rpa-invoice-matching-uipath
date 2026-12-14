@@ -4,7 +4,7 @@ Robot pobiera faktury zakupowe w formacie XML wzorowanym na e-fakturze **KSeF (F
 je z zamówieniem i przyjęciem towaru, księguje zgodne faktury w ERP, a rozbieżności przekazuje
 księgowości z opisem przyczyny w formacie raportu Excel.
 
-## Problem
+## Problem biznesowy
 
 W dziale księgowości każda faktura zakupowa przed zaksięgowaniem musi zostać sprawdzona z dwoma
 dokumentami: **zamówieniem** (czy zgadza się dostawca i cena) i **przyjęciem towaru** (czy
@@ -23,7 +23,7 @@ Mój pomiar: **2 minuty 44 sekundy na jedną fakturę**, najszybszą metodą (ko
 Robot loguje się do ERP i księguje faktury przez formularz w przeglądarce.
 
 
-![Robot księguje faktury w ERP - Gif do dodania]
+![Robot księguje faktury w ERP](docs/images/04_robot.gif)
 
 ### 2. Wynik w kolejce Orchestratora
 
