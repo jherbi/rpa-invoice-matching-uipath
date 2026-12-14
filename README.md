@@ -30,7 +30,7 @@ Robot loguje się do ERP i księguje faktury przez formularz w przeglądarce.
 Każda faktura to osobna pozycja w kolejce z własnym statusem. Faktury zaksięgowane mają status
 *Successful*, a faktury z rozbieżnościami *Failed* z typem **Business Exception** i opisem przyczyny, gotowym dla księgowości.
 
-![Pozycje kolejki](docs/images\01_orchestrator_queue_results.png)
+![Pozycje kolejki](docs/images/01_orchestrator_queue_results.png)
 
 
 ### 3. Oszczędność czasu
