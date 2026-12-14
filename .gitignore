@@ -2,6 +2,7 @@
 data/*
 !data/invoices/
 !data/expected_results.csv
+uipath/InvoicePerformer/Reports/
 
 # Python
 __pycache__/
